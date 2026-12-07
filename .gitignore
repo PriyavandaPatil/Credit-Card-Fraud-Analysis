@@ -1,6 +1,6 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-*.py[codz]
+*.py[cod]
 *$py.class
 
 # C extensions
@@ -216,6 +216,8 @@ tempCodeRunnerFile.py
 
 # Marimo
 marimo/_static/
+
+.idea/
 marimo/_lsp/
 __marimo__/
 
