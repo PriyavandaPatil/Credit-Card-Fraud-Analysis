@@ -80,6 +80,10 @@ Credit-Card-Fraud-Analysis/
 
 ## Power BI Dashboard
 
+### Dashboard Preview
+
+![Credit Card Fraud Analysis Dashboard](dashboard/dashboard_screenshot.png)
+
 The Power BI dashboard presents:
 - Total transactions
 - Fraudulent transactions
